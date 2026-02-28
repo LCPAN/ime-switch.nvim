@@ -5,7 +5,7 @@ local state = require("ime-switch.state")
 local platform = require("ime-switch.platform")
 
 -- Debug mode
-M.debug = true
+M.debug = false
 
 local function log(msg)
   if M.debug then
